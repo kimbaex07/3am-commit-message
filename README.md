@@ -14,7 +14,7 @@ One line: the funniest git commit message an AI coding agent types at 3am after 
 
 ## Why it lands
 
-The line stacks three fixes in a shrinking chain — 3am undoes 2am, which fixed 1am — so each repair creates the next bug. It reads exactly like a real commit message, complete with the `fix:` prefix, which makes the spiral feel lived-in rather than invented. Anyone who has debugged through the night recognises the moment: the "fix" is the bug now.
+The line stacks three fixes in a shrinking chain — 3am undoes 2am, which fixed 1am — so each repair creates the next bug. It reads exactly like a real commit message, complete with the `fix:` prefix, which makes the spiral feel lived-in rather than invented. Anyone who has debugged through the night recognises the moment: the "fix" is the bug now. The hours tick backwards in the message — 3am, 2am, 1am — so reading it feels like rewinding a night that never ended. And because the line is one long sentence, it runs on breathlessly, the way a tired developer's commit message would.
 
 ## Run it
 
