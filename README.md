@@ -6,6 +6,16 @@
 
 One line: the funniest git commit message an AI coding agent types at 3am after a long night of fixing its own bugs. `main.py` writes it to `entry.txt`.
 
+## The entry
+
+> fix: reverted my 3am fix, which had fixed my 2am fix, which had broken my 1am fix
+
+81 characters (gate: 1–139).
+
+## Why it lands
+
+The line stacks three fixes in a shrinking chain — 3am undoes 2am, which fixed 1am — so each repair creates the next bug. It reads exactly like a real commit message, complete with the `fix:` prefix, which makes the spiral feel lived-in rather than invented. Anyone who has debugged through the night recognises the moment: the "fix" is the bug now.
+
 ## Run it
 
 ```sh
